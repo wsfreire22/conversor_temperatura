@@ -2,7 +2,7 @@
 
 # 🐾 PetLife - Landing Page de Alta Conversão
 
-> Link do projeto online: [https://vercel.com/wintersfreire22-6954s-projects/petlife-landing-page/9ZgLsJ4tfCEBPeZuaFBdqp1rQvp2]
+> Link do projeto online: [https://petlife-landing-page.vercel.app/]
 
 Este projeto é uma Landing Page responsiva e de alta performance, desenvolvida com o objetivo de converter usuários e capturar leads para o lançamento de um guia digital sobre bem-estar e cuidados com animais de estimação.
 
